@@ -1,2 +1,5 @@
 # wave-space
-Lightweight TypeScript utilities and helpers (wave-space)
+
+Lightweight `TypeScript` utilities maintained by @kovacgridxo.
+
+- Focus: Latency budgets, cache headers, and honest profiling.
